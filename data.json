@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T21:24:08Z",
+ "updated_at": "2026-12-04T21:20:31Z",
  "arena_date": "2026-11-22",
  "providers": [
   {
@@ -37,6 +37,14 @@
      "score": 1414,
      "rank": 141,
      "current": true
+    },
+    {
+     "id": "gpt-5.6-cyber",
+     "name": "GPT-5.6 Cyber",
+     "released": "2026-10-29",
+     "score": null,
+     "rank": null,
+     "current": false
     },
     {
      "id": "gpt-6.1-terra-pro",
@@ -451,6 +459,30 @@
      "score": 1477,
      "rank": 27,
      "current": true
+    },
+    {
+     "id": "claude-mythos-5.2",
+     "name": "Claude Mythos 5.2",
+     "released": "2026-11-09",
+     "score": null,
+     "rank": null,
+     "current": true
+    },
+    {
+     "id": "claude-mythos-5",
+     "name": "Claude Mythos 5",
+     "released": "2026-10-29",
+     "score": null,
+     "rank": null,
+     "current": false
+    },
+    {
+     "id": "claude-mythos-5.1",
+     "name": "Claude Mythos 5.1",
+     "released": "2026-10-29",
+     "score": null,
+     "rank": null,
+     "current": false
     },
     {
      "id": "claude-haiku-5.5",
