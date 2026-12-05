@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T21:20:31Z",
+ "updated_at": "2026-12-05T21:20:47Z",
  "arena_date": "2026-11-22",
  "providers": [
   {
@@ -420,30 +420,6 @@
      "released": "2024-05-13",
      "score": 1300,
      "rank": 258,
-     "current": false
-    },
-    {
-     "id": "gpt-3.5-turbo-0613",
-     "name": "GPT-3.5 Turbo (older v0613)",
-     "released": "2024-01-25",
-     "score": 1125,
-     "rank": 365,
-     "current": false
-    },
-    {
-     "id": "gpt-3.5-turbo-16k",
-     "name": "GPT-3.5 Turbo 16k",
-     "released": "2023-08-28",
-     "score": null,
-     "rank": null,
-     "current": false
-    },
-    {
-     "id": "gpt-4",
-     "name": "GPT-4",
-     "released": "2023-05-28",
-     "score": 1206,
-     "rank": 328,
      "current": false
     }
    ]
