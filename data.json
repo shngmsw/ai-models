@@ -1,11 +1,19 @@
 {
- "updated_at": "2026-12-10T21:22:48Z",
+ "updated_at": "2026-12-11T21:21:56Z",
  "arena_date": "2026-11-22",
  "providers": [
   {
    "key": "openai",
    "label": "OpenAI",
    "models": [
+    {
+     "id": "gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "released": "2026-12-11",
+     "score": null,
+     "rank": null,
+     "current": true
+    },
     {
      "id": "gpt-6.2-astra-pro",
      "name": "GPT-6.2 Astra Pro",
@@ -20,7 +28,7 @@
      "released": "2026-11-17",
      "score": 1413,
      "rank": 142,
-     "current": true
+     "current": false
     },
     {
      "id": "gpt-6.2-sol-pro",
@@ -303,14 +311,6 @@
      "current": false
     },
     {
-     "id": "gpt-5-pro",
-     "name": "GPT-5 Pro",
-     "released": "2025-10-06",
-     "score": null,
-     "rank": null,
-     "current": false
-    },
-    {
      "id": "gpt-5",
      "name": "GPT-5",
      "released": "2025-08-07",
@@ -332,22 +332,6 @@
      "released": "2025-08-07",
      "score": 1320,
      "rank": 243,
-     "current": false
-    },
-    {
-     "id": "o3-pro",
-     "name": "o3 Pro",
-     "released": "2025-06-10",
-     "score": null,
-     "rank": null,
-     "current": false
-    },
-    {
-     "id": "o3",
-     "name": "o3",
-     "released": "2025-04-16",
-     "score": 1410,
-     "rank": 148,
      "current": false
     },
     {
