@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T21:20:21Z",
+ "updated_at": "2026-12-18T21:20:12Z",
  "arena_date": "2026-12-15",
  "providers": [
   {
@@ -570,6 +570,14 @@
    "key": "google",
    "label": "Gemini",
    "models": [
+    {
+     "id": "gemini-helium",
+     "name": "Gemini Helium",
+     "released": "2026-12-18",
+     "score": null,
+     "rank": null,
+     "current": true
+    },
     {
      "id": "gemini-4-neon",
      "name": "Gemini 4 Neon",
