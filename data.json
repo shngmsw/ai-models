@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T21:20:10Z",
+ "updated_at": "2026-12-21T21:20:02Z",
  "arena_date": "2026-12-18",
  "providers": [
   {
@@ -413,6 +413,22 @@
    "label": "Anthropic",
    "models": [
     {
+     "id": "claude-opus-5.6",
+     "name": "Claude Opus 5.6",
+     "released": "2026-12-21",
+     "score": null,
+     "rank": null,
+     "current": true
+    },
+    {
+     "id": "claude-sonnet-5.6",
+     "name": "Claude Sonnet 5.6",
+     "released": "2026-12-21",
+     "score": null,
+     "rank": null,
+     "current": true
+    },
+    {
      "id": "claude-fable-5.2",
      "name": "Claude Fable 5.2",
      "released": "2026-11-09",
@@ -458,7 +474,7 @@
      "released": "2026-09-28",
      "score": 1470,
      "rank": 36,
-     "current": true
+     "current": false
     },
     {
      "id": "claude-opus-5.5",
@@ -466,7 +482,7 @@
      "released": "2026-09-22",
      "score": 1511,
      "rank": 5,
-     "current": true
+     "current": false
     },
     {
      "id": "claude-fable-5.1",
