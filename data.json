@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T21:20:16Z",
- "arena_date": "2026-12-20",
+ "updated_at": "2026-12-24T21:20:05Z",
+ "arena_date": "2026-12-23",
  "providers": [
   {
    "key": "openai",
@@ -18,7 +18,7 @@
      "id": "gpt-6.3-astra",
      "name": "GPT-6.3 Astra",
      "released": "2026-12-11",
-     "score": 1547,
+     "score": 1548,
      "rank": 1,
      "current": true
     },
@@ -35,7 +35,7 @@
      "name": "GPT-6.2 Astra",
      "released": "2026-11-17",
      "score": 1404,
-     "rank": 160,
+     "rank": 161,
      "current": false
     },
     {
@@ -50,8 +50,8 @@
      "id": "gpt-6.2-sol",
      "name": "GPT-6.2 Sol",
      "released": "2026-11-17",
-     "score": 1414,
-     "rank": 144,
+     "score": 1413,
+     "rank": 146,
      "current": true
     },
     {
@@ -74,8 +74,8 @@
      "id": "gpt-6.1-terra",
      "name": "GPT-6.1 Terra",
      "released": "2026-10-26",
-     "score": 1426,
-     "rank": 109,
+     "score": 1425,
+     "rank": 112,
      "current": true
     },
     {
@@ -106,8 +106,8 @@
      "id": "gpt-6-luna",
      "name": "GPT-6 Luna",
      "released": "2026-09-22",
-     "score": 1389,
-     "rank": 183,
+     "score": 1388,
+     "rank": 184,
      "current": true
     },
     {
@@ -122,8 +122,8 @@
      "id": "gpt-6-sol",
      "name": "GPT-6 Sol",
      "released": "2026-09-22",
-     "score": 1400,
-     "rank": 168,
+     "score": 1399,
+     "rank": 170,
      "current": false
     },
     {
@@ -155,7 +155,7 @@
      "name": "GPT-5.6 Luna",
      "released": "2026-07-09",
      "score": 1431,
-     "rank": 100,
+     "rank": 101,
      "current": false
     },
     {
@@ -171,7 +171,7 @@
      "name": "GPT-5.6 Terra",
      "released": "2026-07-09",
      "score": 1449,
-     "rank": 60,
+     "rank": 61,
      "current": false
     },
     {
@@ -187,7 +187,7 @@
      "name": "GPT-5.6 Sol",
      "released": "2026-07-09",
      "score": 1457,
-     "rank": 50,
+     "rank": 49,
      "current": false
     },
     {
@@ -211,7 +211,7 @@
      "name": "GPT-5.5",
      "released": "2026-04-24",
      "score": 1471,
-     "rank": 34,
+     "rank": 35,
      "current": false
     },
     {
@@ -219,7 +219,7 @@
      "name": "GPT-5.4 Nano",
      "released": "2026-03-17",
      "score": 1372,
-     "rank": 197,
+     "rank": 198,
      "current": false
     },
     {
@@ -227,7 +227,7 @@
      "name": "GPT-5.4 Mini",
      "released": "2026-03-17",
      "score": 1412,
-     "rank": 148,
+     "rank": 149,
      "current": false
     },
     {
@@ -267,7 +267,7 @@
      "name": "GPT-5.2 Chat",
      "released": "2025-12-10",
      "score": 1438,
-     "rank": 88,
+     "rank": 89,
      "current": false
     },
     {
@@ -283,7 +283,7 @@
      "name": "GPT-5.2",
      "released": "2025-12-10",
      "score": 1416,
-     "rank": 138,
+     "rank": 139,
      "current": false
     },
     {
@@ -299,7 +299,7 @@
      "name": "GPT-5.1",
      "released": "2025-11-13",
      "score": 1442,
-     "rank": 79,
+     "rank": 81,
      "current": false
     },
     {
@@ -322,8 +322,8 @@
      "id": "gpt-5",
      "name": "GPT-5",
      "released": "2025-08-07",
-     "score": 1407,
-     "rank": 156,
+     "score": 1406,
+     "rank": 158,
      "current": false
     },
     {
@@ -331,7 +331,7 @@
      "name": "GPT-5 Mini",
      "released": "2025-08-07",
      "score": 1374,
-     "rank": 195,
+     "rank": 196,
      "current": false
     },
     {
@@ -339,7 +339,7 @@
      "name": "GPT-5 Nano",
      "released": "2025-08-07",
      "score": 1320,
-     "rank": 249,
+     "rank": 250,
      "current": false
     },
     {
@@ -347,7 +347,7 @@
      "name": "GPT-4.1",
      "released": "2025-04-14",
      "score": 1383,
-     "rank": 187,
+     "rank": 188,
      "current": false
     },
     {
@@ -355,7 +355,7 @@
      "name": "GPT-4.1 Mini",
      "released": "2025-04-14",
      "score": 1341,
-     "rank": 228,
+     "rank": 229,
      "current": false
     },
     {
@@ -363,7 +363,7 @@
      "name": "GPT-4.1 Nano",
      "released": "2025-04-14",
      "score": 1285,
-     "rank": 281,
+     "rank": 282,
      "current": false
     },
     {
@@ -371,7 +371,7 @@
      "name": "GPT-4o (2024-11-20)",
      "released": "2024-11-20",
      "score": 1300,
-     "rank": 264,
+     "rank": 265,
      "current": false
     },
     {
@@ -379,7 +379,7 @@
      "name": "GPT-4o (2024-08-06)",
      "released": "2024-08-06",
      "score": 1300,
-     "rank": 264,
+     "rank": 265,
      "current": false
     },
     {
@@ -387,7 +387,7 @@
      "name": "GPT-4o-mini",
      "released": "2024-07-18",
      "score": 1286,
-     "rank": 280,
+     "rank": 281,
      "current": false
     },
     {
@@ -395,7 +395,7 @@
      "name": "GPT-4o-mini (2024-07-18)",
      "released": "2024-07-18",
      "score": 1286,
-     "rank": 280,
+     "rank": 281,
      "current": false
     },
     {
@@ -403,7 +403,7 @@
      "name": "GPT-4o",
      "released": "2024-05-13",
      "score": 1300,
-     "rank": 264,
+     "rank": 265,
      "current": false
     },
     {
@@ -411,7 +411,7 @@
      "name": "GPT-4o (2024-05-13)",
      "released": "2024-05-13",
      "score": 1300,
-     "rank": 264,
+     "rank": 265,
      "current": false
     }
    ]
@@ -481,7 +481,7 @@
      "name": "Claude Sonnet 5.5",
      "released": "2026-09-28",
      "score": 1470,
-     "rank": 36,
+     "rank": 38,
      "current": false
     },
     {
@@ -513,7 +513,7 @@
      "name": "Claude Sonnet 5",
      "released": "2026-06-30",
      "score": 1442,
-     "rank": 82,
+     "rank": 83,
      "current": false
     },
     {
@@ -545,14 +545,14 @@
      "name": "Claude Sonnet 4.6",
      "released": "2026-02-17",
      "score": 1458,
-     "rank": 48,
+     "rank": 47,
      "current": false
     },
     {
      "id": "claude-opus-4.6",
      "name": "Claude Opus 4.6",
      "released": "2026-02-04",
-     "score": 1501,
+     "score": 1502,
      "rank": 12,
      "current": false
     },
@@ -561,7 +561,7 @@
      "name": "Claude Opus 4.5",
      "released": "2025-11-24",
      "score": 1451,
-     "rank": 59,
+     "rank": 60,
      "current": false
     },
     {
@@ -569,7 +569,7 @@
      "name": "Claude Haiku 4.5",
      "released": "2025-10-15",
      "score": 1397,
-     "rank": 174,
+     "rank": 175,
      "current": false
     },
     {
@@ -577,7 +577,7 @@
      "name": "Claude Sonnet 4.5",
      "released": "2025-09-29",
      "score": 1438,
-     "rank": 87,
+     "rank": 88,
      "current": false
     },
     {
@@ -585,7 +585,7 @@
      "name": "Claude Opus 4.1",
      "released": "2025-08-05",
      "score": 1419,
-     "rank": 128,
+     "rank": 129,
      "current": false
     }
    ]
@@ -606,7 +606,7 @@
      "id": "gemini-4-neon",
      "name": "Gemini 4 Neon",
      "released": "2026-11-18",
-     "score": 1524,
+     "score": 1527,
      "rank": 4,
      "current": true
     },
@@ -614,7 +614,7 @@
      "id": "gemini-4-hydrogen",
      "name": "Gemini 4 Hydrogen",
      "released": "2026-11-12",
-     "score": 1507,
+     "score": 1506,
      "rank": 7,
      "current": true
     },
@@ -638,7 +638,7 @@
      "id": "gemini-3.8-flash",
      "name": "Gemini 3.8 Flash",
      "released": "2026-09-02",
-     "score": 1500,
+     "score": 1501,
      "rank": 13,
      "current": false
     },
@@ -654,8 +654,8 @@
      "id": "gemini-3.6-flash",
      "name": "Gemini 3.6 Flash",
      "released": "2026-07-21",
-     "score": 1479,
-     "rank": 28,
+     "score": 1480,
+     "rank": 27,
      "current": false
     },
     {
@@ -663,7 +663,7 @@
      "name": "Gemini 3.5 Flash Lite",
      "released": "2026-07-21",
      "score": 1435,
-     "rank": 96,
+     "rank": 97,
      "current": false
     },
     {
@@ -679,7 +679,7 @@
      "name": "Gemini 3.1 Flash Lite",
      "released": "2026-05-07",
      "score": 1416,
-     "rank": 139,
+     "rank": 140,
      "current": false
     },
     {
@@ -687,7 +687,7 @@
      "name": "Gemini 3.1 Flash Lite Preview",
      "released": "2026-03-03",
      "score": 1416,
-     "rank": 139,
+     "rank": 140,
      "current": false
     },
     {
@@ -711,7 +711,7 @@
      "name": "Gemini 2.5 Flash Lite",
      "released": "2025-07-22",
      "score": 1379,
-     "rank": 189,
+     "rank": 190,
      "current": false
     },
     {
@@ -732,8 +732,8 @@
      "id": "grok-4.7",
      "name": "Grok 4.7",
      "released": "2026-09-21",
-     "score": 1398,
-     "rank": 171,
+     "score": 1399,
+     "rank": 172,
      "current": true
     },
     {
@@ -741,7 +741,7 @@
      "name": "Grok 4.6",
      "released": "2026-08-12",
      "score": 1430,
-     "rank": 102,
+     "rank": 103,
      "current": false
     },
     {
@@ -749,7 +749,7 @@
      "name": "Grok 4.5",
      "released": "2026-07-08",
      "score": 1448,
-     "rank": 64,
+     "rank": 65,
      "current": false
     },
     {
@@ -757,7 +757,7 @@
      "name": "Grok 4.3",
      "released": "2026-04-30",
      "score": 1397,
-     "rank": 173,
+     "rank": 174,
      "current": false
     },
     {
@@ -765,7 +765,7 @@
      "name": "Grok 4.20 Multi-Agent",
      "released": "2026-03-31",
      "score": 1451,
-     "rank": 57,
+     "rank": 59,
      "current": false
     },
     {
@@ -773,7 +773,7 @@
      "name": "Grok 4.20",
      "released": "2026-03-31",
      "score": 1452,
-     "rank": 56,
+     "rank": 58,
      "current": false
     }
    ]
@@ -835,7 +835,7 @@
      "name": "Muse Glimmer 30B",
      "released": "2026-08-09",
      "score": 1390,
-     "rank": 181,
+     "rank": 182,
      "current": false
     },
     {
@@ -851,7 +851,7 @@
      "name": "Muse Spark 1.1",
      "released": "2026-07-16",
      "score": 1479,
-     "rank": 27,
+     "rank": 28,
      "current": false
     }
    ]
