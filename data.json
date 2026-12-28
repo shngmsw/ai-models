@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T21:20:11Z",
+ "updated_at": "2026-12-28T21:20:23Z",
  "arena_date": "2026-12-24",
  "providers": [
   {
@@ -683,14 +683,6 @@
      "current": false
     },
     {
-     "id": "gemini-3.1-flash-lite-preview",
-     "name": "Gemini 3.1 Flash Lite Preview",
-     "released": "2026-03-03",
-     "score": 1416,
-     "rank": 142,
-     "current": false
-    },
-    {
      "id": "gemini-3.1-pro-preview",
      "name": "Gemini 3.1 Pro Preview",
      "released": "2026-02-19",
@@ -712,14 +704,6 @@
      "released": "2025-07-22",
      "score": 1379,
      "rank": 192,
-     "current": false
-    },
-    {
-     "id": "gemini-2.5-pro-preview",
-     "name": "Gemini 2.5 Pro Preview 06-05",
-     "released": "2025-06-05",
-     "score": null,
-     "rank": null,
      "current": false
     }
    ]
